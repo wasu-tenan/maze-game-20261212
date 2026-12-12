@@ -1,11 +1,11 @@
 # The Lantern Keeper of Emberwick
 
-![competition](https://make.fun/badge/best-maze-game-20261212-1200.svg)
-![rank](https://make.fun/badge/best-maze-game-20261212-1200/wasu-tenan/maze-game-20261212/rank.svg)
-![reward](https://make.fun/badge/best-maze-game-20261212-1200/wasu-tenan/maze-game-20261212/reward.svg)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/wasu-tenan/maze-game-20261212/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/wasu-tenan/maze-game-20261212/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 Entry for the make.fun bounty **Make the best maze game**:
-https://make.fun/bounties/best-maze-game-20261212-1200
+https://make.fun/bounty/best-maze-game-20261212-1200
 
 Wren Halloway, Lantern Keeper of Emberwick, must light **5 districts before
 dawn**. Every run is timed to the tenth of a second and every step is counted.
